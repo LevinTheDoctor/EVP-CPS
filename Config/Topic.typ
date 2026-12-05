@@ -1,5 +1,5 @@
 // Worum es in diesem Lernzettel geht. Erscheint auf dem Deckblatt.
-#let titel = "Sortierverfahren"
-#let subtitel = "Vergleich, Laufzeit und Auswahl in der Praxis"
-#let subject = "Fachinformatik – Anwendungsentwicklung"
-#let description = "Überblick über die gängigen Sortierverfahren, ihre Laufzeiten und die Frage, wann welches Verfahren sinnvoll ist."
+#let titel = "Cyber-physische Systeme"
+#let subtitel = "Grundlagen, LPWAN, SBC und Mikrocontroller"
+#let subject = "Fachinformatik – Anwendungsentwicklung (EVP)"
+#let description = "Lernzettel zur Klausur: Grundlagen von CPS, Industrie 4.0 und Automatisierungspyramide, Treiber und Nachhaltigkeit, LPWAN-Techniken, Anwendungsfelder mit Retrofitting sowie Single Board Computer und Mikrocontroller im Vergleich."

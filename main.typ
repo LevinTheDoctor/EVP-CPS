@@ -40,14 +40,44 @@
   // Im Text mit #abk("KI") verwenden. Die erste Verwendung schreibt die Langform
   // aus; das Abkürzungsverzeichnis listet nur, was auch benutzt wurde.
   abkuerzungen: (
-    "KI": "Künstliche Intelligenz",
-    "OOP": "Objektorientierte Programmierung",
-    "API": "Application Programming Interface",
+    "3GPP": "3rd Generation Partnership Project",
+    "ADC": "Analog-Digital-Converter",
+    "CPPS": "Cyber-physisches Produktionssystem",
+    "CPS": "Cyber-physisches System",
+    "DSGVO": "Datenschutz-Grundverordnung",
+    "eMBB": "Enhanced Mobile Broadband",
+    "ERP": "Enterprise Resource Planning",
+    "IIoT": "Industrial Internet of Things",
+    "IoT": "Internet of Things",
+    "LoRaWAN": "Long Range Wide Area Network",
+    "LPWAN": "Low Power Wide Area Network",
+    "M2M": "Machine-to-Machine",
+    "MCU": "Microcontroller Unit",
+    "MES": "Manufacturing Execution System",
+    "mMTC": "Massive Machine Type Communication",
+    "NB-IoT": "Narrowband IoT",
+    "NPU": "Neural Processing Unit",
+    "PoE": "Power over Ethernet",
+    "QoS": "Quality of Service",
+    "ROS": "Robot Operating System",
+    "RTOS": "Real-Time Operating System",
+    "SBC": "Single Board Computer",
+    "SCADA": "Supervisory Control and Data Acquisition",
+    "SoC": "System on a Chip",
+    "SPS": "Speicherprogrammierbare Steuerung",
+    "UNB": "Ultra-Narrow-Band",
+    "URLLC": "Ultra-Reliable Low Latency Communication",
   ),
 )
 
 // --- Kapitel ---------------------------------------------------------------------------
-#include "Content/01-sortierverfahren.typ"
+#include "Content/01-Grundlagen-CPS.typ"
+#include "Content/02-Einfluss-Faktoren-Nachhaltigkeit.typ"
+#include "Content/03-LPWAN.typ"
+#include "Content/04-Anwendungsfelder.typ"
+#include "Content/05-SBC.typ"
+#include "Content/06-Mikrocontroller.typ"
 
 // --- Literaturverzeichnis ---------------------------------------------------------------
-#literaturverzeichnis(datei: "/Bibliography/literatur.bib")
+// Aktuell ohne Quellenbelege – bei Bedarf wieder einkommentieren.
+// #literaturverzeichnis(datei: "/Bibliography/literatur.bib")
