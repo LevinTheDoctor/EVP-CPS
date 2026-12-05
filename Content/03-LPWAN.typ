@@ -28,6 +28,9 @@ Smart Metering (Zähler für Strom, Gas, Wasser), Parkplatzsensoren, Füllstands
 - Meist *Sterntopologie*: Alle Geräte funken direkt zur Basisstation, kein Mesh.
 - Viele LPWAN-Techniken nutzen *lizenzfreie Frequenzen* (in Europa das 868-MHz-Band). Dort gilt ein *Duty Cycle* von meist 1 %, ein Gerät darf also nur 1 % der Zeit senden.
 
+
+#abbildung(image("/Assets/Images/lpwan-architektur.svg", width: 100%), titel: [Aufbau eines LPWAN-Netzes]) <abb-lpwan-architektur>
+
 == Sigfox
 
 Sigfox ist eine proprietäre LPWAN-Technik des gleichnamigen französischen Unternehmens (gegründet 2010). Sigfox betreibt das Netz selbst oder über Partner pro Land, Kunden kaufen nur Geräte und ein Abo. Nach der Insolvenz 2022 wurde Sigfox vom Unternehmen *UnaBiz* übernommen und wird als „0G-Netz" weitergeführt.

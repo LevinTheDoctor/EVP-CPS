@@ -30,6 +30,9 @@ Ein #abk("CPS") verbindet die *physische Welt* (Maschinen, Gebäude, Fahrzeuge, 
   [*Handeln:* Aktoren greifen in die physische Welt ein – der Kreislauf beginnt von vorn.],
 )
 
+
+#abbildung(image("/Assets/Images/cps-regelkreis.svg", width: 85%), titel: [Grundprinzip eines cyber-physischen Systems]) <abb-cps-regelkreis>
+
 === Typische Merkmale
 
 - *Vernetzung:* Systeme kommunizieren untereinander (Machine-to-Machine, #abk("M2M")).
@@ -76,6 +79,9 @@ Ein #abk("CPS") verbindet die *physische Welt* (Maschinen, Gebäude, Fahrzeuge, 
   [Industrie 4.0], [ab ca. 2011], [Vernetzte, intelligente Produktion], [CPS/CPPS, IoT, Cloud, KI, Big Data],
 )
 
+
+#abbildung(image("/Assets/Images/industrielle-revolutionen.svg", width: 100%), titel: [Die vier industriellen Revolutionen]) <abb-industrielle-revolutionen>
+
 #infobox(title: [Industrie 4.0])[
   Der Begriff wurde 2011 auf der Hannover Messe geprägt und ist ein Zukunftsprojekt der deutschen Bundesregierung. Ziel ist die *Smart Factory*: Maschinen, Produkte und Menschen sind vernetzt, Produktionsprozesse organisieren sich weitgehend selbst, Produkte lassen sich bis zur *Losgröße 1* individuell und trotzdem wirtschaftlich fertigen.
 ]
@@ -94,6 +100,9 @@ Die Automatisierungspyramide teilt die Informationsverarbeitung in einem Unterne
   [1], [Feldebene], [Ein-/Ausgabe zum Prozess über Feldbusse], [Millisekunden],
   [0], [Prozessebene], [Sensoren und Aktoren direkt am Prozess], [Echtzeit],
 )
+
+
+#abbildung(image("/Assets/Images/automatisierungspyramide.svg", width: 100%), titel: [Automatisierungspyramide]) <abb-automatisierungspyramide>
 
 #infobox(title: [Wandel durch Industrie 4.0])[
   Klassisch läuft die Kommunikation streng hierarchisch von Ebene zu Ebene. Mit CPS wird die starre Pyramide zunehmend *aufgelöst* und zu einem *vernetzten Modell*. Jede Komponente – vom Sensor bis zum ERP-System – kann direkt mit jeder anderen kommunizieren (z. B. über OPC UA oder MQTT). Daten aus der Feldebene stehen so ohne Umwege in der Cloud zur Verfügung.
